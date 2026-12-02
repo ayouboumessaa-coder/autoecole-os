@@ -1,5 +1,6 @@
-import { Sonner, toast } from 'sonner'
+import { toast } from 'sonner'
 import type { ToastProps } from 'sonner'
 
-export { Sonner, toast }
+// Sonner component not directly exported - use Toaster from sonner or the useToast hook
+export { toast }
 export type { ToastProps }
